@@ -1,3 +1,3 @@
 # Problem Statement
 
-Coordenadores logísticos precisam de visibilidade em tempo real das cargas para reduzir retrabalho e melhorar a comunicação com seus clientes.
+Coordenadores logísticos e clientes precisam de visibilidade confiável e em tempo hábil sobre o andamento das cargas, porque atrasos de informação geram retrabalho, insegurança operacional e excesso de contatos manuais com a equipe.
